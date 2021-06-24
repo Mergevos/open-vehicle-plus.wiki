@@ -8,3 +8,20 @@
         * Vehicle_GetLightsState
         * Vehicle_SetLightsRunState
         * Vehicle_GetLightsRunState
+     * Alarms
+        * Vehicle_SetAlarms
+        * Vehicle_GetAlarms
+     * Doors
+        * Vehicle_SetDoorState
+        * Vehicle_GetDoorState
+        * Vehicle_GetDoorsLockState
+        * Vehicle_SetDoorsLockState
+     * Tires 
+        * Vehicle_SetTireState
+        * Vehicle_GetTireState
+     * Plates
+        * Vehicle_GetNumberPlate
+        * Vehicle_SetNumberPlate
+     * Windows 
+        * Vehicle_SetWindows
+        * Vehicle_GetWindows
