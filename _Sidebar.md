@@ -3,3 +3,8 @@
      * Engines
         * Vehicle_SetEngineState
         * Vehicle_GetEngineState
+     * Lights
+        * Vehicle_SetLightsState
+        * Vehicle_GetLightsState
+        * Vehicle_SetLightsRunState
+        * Vehicle_GetLightsRunState
