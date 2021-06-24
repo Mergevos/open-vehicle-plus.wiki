@@ -25,3 +25,9 @@
      * Windows 
         * Vehicle_SetWindows
         * Vehicle_GetWindows
+     * Panels
+        * Vehicle_SetPanelStates
+        * Vehicle_GetPanelStates
+        * Vehicle_SetBumperStates
+        * Vehicle_GetBumperStates
+        * Vehicle_GetWindshieldState
