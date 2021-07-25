@@ -45,8 +45,20 @@ Vehicle_SetEngineState(vehicleGroup, E_ENGINE_STATE_ON); // Correct
 Vehicle_SetEngineState(vehicleGroup, 1); // WILL GIVE YOU WARNING
 ```
 
-To obtain vehicle state, simply use `Vehicle_GetEngineState` function. Simple. It return state directly, altough, you can't use groups, it just accepts vehicle IDs.
+To obtain vehicle state, simply use `Vehicle_GetEngineState` function. Simple. It return state directly, altough, you can't use groups, it just accepts vehicle IDs. 
 
 ```c
 Vehicle_GetEngineState(vehicleid);
+```
+
+It returns tagged value, that means if you are going to store the value of function above has returned, you have to use tagged variable also.
+
+```c
+new e_ENGINE_STATES: variableToGetEngineState;
+variableToGetEngineState = Vehicle_GetEngineState(vehicleid); // correct
+
+// --
+
+new variableToGetEngineState;
+variableToGetEngineState = Vehicle_GetEngineState(vehicleid); // WILL GIVE YOU A WARNING
 ```
