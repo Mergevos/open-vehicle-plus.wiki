@@ -1,0 +1,2 @@
+This library has been made to ease use of vehicle functions provided by SA:MP. I've spent most of my free time to develop a library that everyone can use.
+This is also the biggest library I've ever made. Therefore, if you find any bugs, feel free to request a pull or report me. 
