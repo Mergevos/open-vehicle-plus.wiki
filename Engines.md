@@ -8,7 +8,7 @@ These values are modified via `SetVehicleParamsEx` function.
 - There's a function in SA:MP which allows you to change engine states. It's as mentioned above, `SetVehicleParamsEx`. The function actually is used to modify all values of all vehicle parts, like bonnet, objective, alarms, boot etc... 
 Therefore, you need to take into account you are going to need all those values gotten before you can modify. The values from all vehicle params. Let's take a look how it looks. We'll take a closer look into an example from SA:MP/open.mp wikipedia. 
 
-```c
+```pawn
 // If setting a single parameter, you should obtain the current parameters so they aren't ALL changed
 new
     engine, lights, alarm, doors, bonnet, boot, objective;
@@ -25,7 +25,7 @@ With vehicle-framework, this becomes a lot easier, as framework finishes all thi
 > A tag is a prefix to a variable which tells the compiler to treat the variable specially under certain circumstances.
 The tags are either `E_ENGINE_STATE_ON` or `E_ENGINE_STATE_OFF`, and that's used in only one function, thus, look below. The tags' names are pretty self-explanatory. You got the point just by reading them, one turns engine on, the other off. Enough, let's look at the code.
 
-```c 
+```pawn 
 
 // So, you created a vehicle and it returned its id stored in variable `vehicleid` and later in script you use
 
@@ -34,12 +34,12 @@ Vehicle_SetEngineState(vehicleid, E_ENGINE_STATE_ON);
 
 Easy, isn't it? But don't mix this with:
 
-```c
+```pawn
 Vehicle_SetEngineState(vehicleid, 1); // WILL GIVE YOU WARNING
 ```
 This will clearly give you a warning. The function `Vehicle_SetEngineState` is very smart. It tags the first parameter with `VEHICLE_FRAMEWORK_TAGS`, thus, it allows you to use different things, like vehicle groups, instead of just vehicleid. Therefore, it accepts either group ID or vehicle ID in first parameter.
 
-```c
+```pawn
 new VehicleGroup: vehicleGroup;
 Vehicle_SetEngineState(vehicleGroup, E_ENGINE_STATE_ON); // Correct
 Vehicle_SetEngineState(vehicleGroup, 1); // WILL GIVE YOU WARNING
@@ -47,13 +47,13 @@ Vehicle_SetEngineState(vehicleGroup, 1); // WILL GIVE YOU WARNING
 
 To obtain vehicle state, simply use `Vehicle_GetEngineState` function. Simple. It return state directly, altough, you can't use groups, it just accepts vehicle IDs. 
 
-```c
+```pawn
 Vehicle_GetEngineState(vehicleid);
 ```
 
 It returns tagged value, that means if you are going to store the value of function above has returned, you have to use tagged variable also.
 
-```c
+```pawn
 new e_ENGINE_STATES: variableToGetEngineState;
 variableToGetEngineState = Vehicle_GetEngineState(vehicleid); // correct
 
