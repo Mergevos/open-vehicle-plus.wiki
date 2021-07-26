@@ -35,7 +35,7 @@ E_LIGHT_ON,
 E_LIGHT_OFF,
 E_LIGHTS_OFF,
 E_LIGHTS_ON  
-```.
+```
 Take into account the ending 'S'. The ones without are used to modify damage status, and the others are used to modify running status. The tags' names are pretty self-explanatory. You got the point just by reading them, ones turn light/s on, the others turn them off. Take a closer look.
 
 ```pawn 
