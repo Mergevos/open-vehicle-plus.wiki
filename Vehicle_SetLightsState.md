@@ -4,7 +4,7 @@ Sets lights damage state, this doesn't toggle its on or off, but damaged or not.
 
 ## Syntax
 
-```c
+```pawn
 Vehicle_SetLightsState(VEHICLE_FRAMEWORK_TAGS: id, e_LIGHT_STATES: left_lights, e_LIGHT_STATES: right_lights, e_LIGHT_STATES: back_lights, tag=tagof(id)) 
 ```
 
