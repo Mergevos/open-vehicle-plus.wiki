@@ -5,7 +5,7 @@ Gets lights damage states.
 ## Syntax
 
 ```pawn
-Vehicle_GetLightsState(VEHICLE_FRAMEWORK_TAGS: id, &e_LIGHT_STATES: left_lights, &e_LIGHT_STATES: right_lights, &e_LIGHT_STATES: back_lights, tag=tagof(id)) 
+Vehicle_GetLightsState(vehicleid, &e_LIGHT_STATES: left_lights, &e_LIGHT_STATES: right_lights, &e_LIGHT_STATES: back_lights, tag=tagof(id)) 
 ```
 
 |Param|Definition|
