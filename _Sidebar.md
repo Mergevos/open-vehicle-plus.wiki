@@ -8,7 +8,7 @@
         * [Vehicle_GetLightsState](https://github.com/Mergevos/samp-vehicle-framework/wiki/Vehicle_GetLightsState)
         * [Vehicle_SetLightsRunState](https://github.com/Mergevos/samp-vehicle-framework/wiki/Vehicle_SetLightsRunState)
         * [Vehicle_GetLightsRunState](https://github.com/Mergevos/samp-vehicle-framework/wiki/Vehicle_GetLightsRunState)
-     * Alarms
+     * [**Alarms**](https://github.com/Mergevos/samp-vehicle-framework/wiki/Alarms)
         * Vehicle_SetAlarms
         * Vehicle_GetAlarms
      * Doors
