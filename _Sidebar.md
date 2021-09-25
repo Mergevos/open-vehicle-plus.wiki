@@ -11,7 +11,7 @@
      * [**Alarms**](https://github.com/Mergevos/samp-vehicle-framework/wiki/Alarms)
         * [Vehicle_SetAlarms](https://github.com/Mergevos/samp-vehicle-framework/wiki/Vehicle_SetAlarms)
         * [Vehicle_GetAlarms](https://github.com/Mergevos/samp-vehicle-framework/wiki/Vehicle_GetAlarms)
-     * Doors
+     * [**Doors**](https://github.com/Mergevos/samp-vehicle-framework/wiki/Doors)
         * Vehicle_SetDoorState
         * Vehicle_GetDoorState
         * Vehicle_GetDoorsLockState
